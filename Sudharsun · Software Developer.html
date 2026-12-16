@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sudharsun · Software Developer</title>
+<meta name="claude:search" content="Dark portfolio of Sudharsun, a software developer in Chennai with 4+ years in ASP.NET, C#, REST APIs and SQL. Sections for experience, skills, projects, an education card with career timeline, and contact. Mint green and blue accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b14;--surface:#0d1525;--line:#1a2842;--ink:#eaf0fa;--muted:#8a9bb8;--mint:#2fd9a0;--blue:#22b4f5;--violet:#6d6bd6;--soft:#101c33;--nav:#070b14ee;
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#f2f6fb;--surface:#fff;--line:#d5deeb;--ink:#0c1a2e;--muted:#52627c;--mint:#0a9d73;--blue:#0a7fc2;--violet:#5553c4;--soft:#e8f0f9;--nav:#f2f6fbee;color-scheme:light}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Outfit",system-ui,sans-serif}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:700;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:72px;max-width:1280px}
+.logo{font-size:24px;font-weight:700;color:var(--blue);text-decoration:none}.logo small{color:var(--muted);font-size:16px;font-weight:400}
+nav ul{display:flex;gap:6px;align-items:center;list-style:none;margin:0;padding:0}
+nav li a{display:block;padding:8px 16px;border-radius:10px;text-decoration:none;color:var(--muted)}
+nav li a:hover{color:var(--ink)}nav li a.on{background:var(--soft);color:var(--blue)}
+.pill{border:1px solid var(--blue);color:var(--blue);border-radius:10px;padding:9px 20px;text-decoration:none;font-weight:500;margin-left:10px}
+.theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:10px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer}
+.hero{padding:100px 0 56px}
+.eyebrow{color:var(--blue);font-weight:600;margin-bottom:14px;display:block}
+.hero h1{font-size:clamp(52px,10vw,104px);font-weight:800;background:linear-gradient(90deg,var(--mint),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+.hero h2{font-size:clamp(22px,3.6vw,34px);font-weight:500;margin:12px 0 22px}
+.hero p{max-width:36em;color:var(--muted);font-size:19px;margin:0 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid var(--line)}
+.btn.main{background:linear-gradient(90deg,var(--mint),var(--blue));color:#06111c;border:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:52px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.stat b{display:block;font-size:36px;line-height:1;color:var(--mint)}.stat span{color:var(--muted);font-size:15px}
+section{padding:72px 0}
+section h2{font-size:clamp(34px,5vw,48px);color:var(--mint);margin-bottom:34px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden}
+.card.top::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--mint),var(--blue))}
+.jobs{display:grid;gap:20px}
+.job header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.job h3{font-size:24px}.co{color:var(--blue);font-weight:600;margin:4px 0 10px}
+.badge{display:inline-block;background:#2fd9a01f;border:1px solid #2fd9a055;color:var(--mint);border-radius:999px;padding:4px 16px;font-size:14.5px;font-weight:600}
+.job p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:4px 13px;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid h3{font-size:20px;color:var(--blue)}.grid .tags{margin-top:16px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:4px 26px;margin-bottom:16px}
+.proj summary{cursor:pointer;padding:20px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.proj summary::-webkit-details-marker{display:none}
+.proj summary h3{font-size:22px}.proj summary::after{content:"+";font-size:28px;color:var(--mint)}
+.proj[open] summary::after{content:"–"}
+.proj .body{padding-bottom:22px;color:var(--muted);font-size:16.5px}
+.proj p{margin:0 0 12px}.proj ul{margin:0;padding-left:20px}.proj li{margin-bottom:4px}
+.edu{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.edu .card{padding:36px}
+.edu h3{font-size:34px;margin:22px 0 8px}.edu .sub{color:var(--blue);font-weight:600;font-size:20px;margin-bottom:28px}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:14px 12px;color:var(--muted)}.kv b{color:var(--ink);font-weight:500}
+.cgpa{font-size:40px;font-weight:700;color:var(--mint);line-height:1}.cgpa small{font-size:16px;color:var(--muted);font-weight:400}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:58px 1fr;gap:20px;padding-bottom:30px;position:relative}
+.tl li:not(:last-child)::after{content:"";position:absolute;left:28px;top:58px;bottom:2px;width:2px;background:var(--line)}
+.node{width:56px;height:56px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--blue);background:var(--soft)}
+.node.g{border-color:var(--mint);color:var(--mint)}.node.v{border-color:var(--violet);color:#9a98f0}
+.tl b{font-size:20px;display:block;margin-top:2px}.tl span{color:var(--muted);font-size:15.5px}
+.contact-list{display:flex;gap:28px;flex-wrap:wrap;color:var(--muted);margin:0 0 26px}
+footer{padding:28px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:820px){.edu{grid-template-columns:1fr;gap:32px}nav li{display:none}nav li.keep{display:block}.hero{padding-top:56px}}
+
+.xp{display:grid;grid-template-columns:230px 1fr;gap:44px;margin-bottom:28px}
+.side{border-right:1px solid var(--line);padding-right:24px}.side p{margin:12px 0 0;color:var(--muted);font-size:16px}
+.b2{background:#6d6bd61f;border-color:#6d6bd655;color:#9a98f0}
+.note{color:var(--muted);font-style:italic;margin-bottom:6px}
+.panel{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px}
+.panel h4,.cols h4{margin:0 0 12px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:#8f8df0}
+.panel ul{margin:0;padding-left:20px;color:var(--muted)}.panel li{margin-bottom:8px}
+.chips{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}.chips em{font-style:normal;font-size:13px;color:var(--mint);border:1px solid #2fd9a055;border-radius:999px;padding:2px 12px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:6px 0 4px}.cols ul{margin:0;padding-left:20px}
+.ct{background:linear-gradient(180deg,var(--surface),var(--bg));border:1px solid var(--line);border-radius:26px;padding:56px 34px;text-align:center}
+.eyebrow.mid{letter-spacing:.14em;font-size:15px}.ct h2.mid{color:var(--ink);margin-bottom:16px}
+.grad{background:linear-gradient(90deg,var(--blue),#8b7cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro{max-width:34em;margin:0 auto 40px;color:var(--muted);font-size:19px}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;text-align:center}
+.cc{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:30px 20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.cc .ic{font-size:38px}.cc small{letter-spacing:.12em;color:var(--muted);font-weight:600}.cc b{font-size:17px;word-break:break-all}
+.cc .sp{flex:1}.act{border:1px solid var(--blue);color:var(--blue);border-radius:10px;padding:9px 20px;text-decoration:none;font-weight:600;background:#22b4f514}
+.alt{color:var(--muted);font-size:14px}.copy{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:3px 14px;font:inherit;font-size:14px;cursor:pointer}
+@media(max-width:820px){.xp{grid-template-columns:1fr;gap:14px}.side{border:0;padding:0}.cols{grid-template-columns:1fr}.chips{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">SV <small>/ SD</small></a>
+<ul id="menu"><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li><li class="keep"><a class="pill" href="https://linkedin.com/in/sudharsun-v-18315a337">LinkedIn ↗</a></li><li class="keep"><button class="theme" id="theme" type="button">Theme</button></li></ul></div></nav>
+
+<div class="wrap" id="top">
+<header class="hero">
+  <span class="eyebrow">Hello, I’m</span>
+  <h1>Sudharsun</h1>
+  <h2>Software Developer · .NET Full-stack</h2>
+  <p>Full-stack developer in Chennai with 4+ years of experience in ASP.NET, C#, REST APIs and SQL. I build enterprise applications, keep them running in production and make them faster.</p>
+  <div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/SudharsunSudhi">GitHub ↗</a><a class="btn" href="#contact">Contact me</a></div>
+  <div class="stats">
+    <div class="stat"><b>4+</b><span>Years of experience</span></div>
+    <div class="stat"><b>2</b><span>Companies</span></div>
+    <div class="stat"><b>20L+</b><span>Subscribers served</span></div>
+  </div>
+</header>
+
+<section id="experience">
+  <span class="eyebrow">Where I’ve worked</span><h2>Experience</h2>
+  <div class="xp"><div class="side"><span class="badge">LATEST</span><p>Dec 2025 – Aug 2026</p><p>9 months</p></div>
+    <article class="card top"><h3>Software Developer</h3><div class="co">Knet Solutions Pvt Ltd</div><div class="note">Customer lifecycle and subscriber management platform</div>
+      <div class="tags"><span>ASP.NET Core</span><span>Web API</span><span>SQL Server</span><span>Angular</span></div>
+      <div class="panel"><h4>Customer lifecycle modules</h4><ul><li>Developed customer termination, RMN (Remove Mobile Number) management, multi-device mapping and static IP renewal modules.</li><li>Built UI screens and ASP.NET Core backend APIs for every module, with business validations and exception handling.</li><li>Implemented secure data handling, CRUD operations and workflow-based services.</li></ul></div>
+      <div class="panel"><h4>Production support</h4><ul><li>Handled production issues, bug fixes and enhancements while keeping data accurate and reliable.</li></ul></div></article></div>
+  <div class="xp"><div class="side"><span class="badge b2">EARLIER</span><p>Dec 2021 – Nov 2025</p><p>4 years</p></div>
+    <article class="card top"><h3>Junior Software Developer</h3><div class="co">Kal Cables Pvt Ltd</div><div class="note">Pricing, billing and customer management systems</div>
+      <div class="tags"><span>ASP.NET MVC</span><span>C#</span><span>jQuery</span><span>Stored Procedures</span><span>SQL Server</span></div>
+      <div class="panel"><h4>Pricing and billing applications</h4><ul><li>Developed web applications for pricing, billing and customer management.</li><li>Implemented pricing rules and proration logic for accurate plan charges.</li><li>Wrote and optimized stored procedures and SQL queries for performance.</li></ul></div>
+      <div class="panel"><h4>Production support</h4><ul><li>Provided production support, bug fixes and continuous enhancements.</li><li>Worked with business and internal teams to deliver new rules and integrations.</li></ul></div></article></div>
+</section>
+
+<section id="skills">
+  <span class="eyebrow">What I use</span><h2>Skills and tools</h2>
+  <div class="grid">
+    <div class="card"><h3>Languages and frameworks</h3><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>WCF</span><span>Angular</span><span>JavaScript</span><span>jQuery</span><span>HTML</span><span>CSS</span><span>Entity Framework</span><span>LINQ</span></div></div>
+    <div class="card"><h3>AI and automation</h3><div class="tags"><span>GitHub Copilot</span><span>Claude AI</span><span>Prompt engineering</span></div></div>
+    <div class="card"><h3>APIs and channels</h3><div class="tags"><span>REST API</span><span>Web API</span><span>WCF / SOAP</span><span>Postman</span><span>SoapUI</span></div></div>
+    <div class="card"><h3>Databases</h3><div class="tags"><span>MS SQL Server</span><span>MySQL</span><span>Oracle</span><span>PL/SQL</span><span>Stored procedures</span><span>Query optimization</span></div></div>
+    <div class="card"><h3>DevOps and tools</h3><div class="tags"><span>Git</span><span>Visual Studio</span><span>VS Code</span><span>IIS</span><span>Azure</span><span>Agile / Scrum</span></div></div>
+    <div class="card"><h3>Monitoring and practices</h3><div class="tags"><span>Elasticsearch</span><span>Kibana</span><span>Testing</span><span>Exception handling</span><span>Production support</span></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <span class="eyebrow">What I’ve built</span><h2>Projects</h2>
+  <details class="proj" open><summary><h3>Pricing Centre and Rating Applications</h3><span class="chips"><em>Pricing</em><em>Service-based</em></span></summary><div class="body">
+    <p>Pricing Centre is a web application to configure and manage package pricing. Rating is an internal service that other systems call to calculate plan charges from the purchase date and billing cycle.</p>
+    <div class="cols"><div><h4>Key features</h4><ul><li>Create new package prices and assign channels to customer packages.</li><li>Multiple schemes per plan that customers can activate.</li><li>Mapping of margins, taxes, offers and discounts for accurate pricing.</li><li>Proration: total days, daily plan rate and final amount from bill date, from-date and to-date.</li><li>Dynamic, rule-based charge calculations.</li></ul></div><div><h4>What I did</h4><ul><li>Designed responsive pages with ASP.NET MVC, HTML, CSS, jQuery and JavaScript.</li><li>Developed pricing, scheme, channel management and rating services.</li><li>Created and optimized stored procedures for retrieval and updates.</li><li>Ensured performance and accuracy of proration and pricing calculations.</li><li>Worked with business teams on pricing rules and integrations.</li></ul></div></div>
+    <div class="tags"><span>ASP.NET MVC</span><span>C#</span><span>SQL Server</span><span>jQuery</span><span>Stored Procedures</span></div></div></details>
+  <details class="proj"><summary><h3>SCV Connect</h3><span class="chips"><em>20 lakh+ subscribers</em><em>Customer management</em></span></summary><div class="body">
+    <p>A customer management system that keeps complete customer and plan information for more than 20 lakh subscribers, used by operators to activate customers and assign plans.</p>
+    <div class="cols"><div><h4>Key features</h4><ul><li>Plan types: Add-on Packs, Combo Packs and Basic Packs.</li><li>New customer activation with detailed information capture.</li><li>Operators assign plans and schemes during activation.</li><li>Notification alerts for upcoming plan expiry.</li><li>Automatic disconnection for non-payment by marking customers inactive.</li></ul></div><div><h4>What I did</h4><ul><li>Implemented customer activation, plan assignment and status updates in ASP.NET MVC.</li><li>Integrated notification logic for plan expiry alerts.</li><li>Ensured data consistency and validation across modules.</li><li>Handled bug fixing, maintenance and feature enhancements.</li></ul></div></div>
+    <div class="tags"><span>ASP.NET MVC</span><span>C#</span><span>SQL Server</span><span>Notifications</span></div></div></details>
+  <details class="proj"><summary><h3>Customer Portal</h3><span class="chips"><em>ASP.NET Core</em><em>REST APIs</em></span></summary><div class="body">
+    <p>A portal with modules for the customer lifecycle, built with a front-end UI and ASP.NET Core backend APIs, with proper business validations for each action.</p>
+    <div class="cols"><div><h4>Key features</h4><ul><li>Customer termination.</li><li>RMN (Remove Mobile Number) updates.</li><li>Multi-device mapping.</li><li>Static IP renewal.</li><li>Secure data handling with CRUD and workflow-based services.</li></ul></div><div><h4>What I did</h4><ul><li>Developed front-end UI screens and backend ASP.NET Core APIs for all modules.</li><li>Implemented business validations, exception handling and secure data processing.</li><li>Ensured data integrity, accuracy and system reliability.</li><li>Provided production support, bug fixes and enhancements.</li></ul></div></div>
+    <div class="tags"><span>ASP.NET Core</span><span>REST API</span><span>Angular</span><span>SQL Server</span></div></div></details>
+</section>
+
+<section id="education">
+  <span class="eyebrow">Academic background</span><h2>Education</h2>
+  <div class="edu">
+    <div class="card top">
+      <span class="badge">Graduated 2021</span>
+      <h3>B.Sc Computer Science</h3>
+      <div class="sub">Bachelor of Science</div>
+      <div class="kv"><span>Institution</span><b>Aditanar College of Arts and Science</b><span>University</span><b>Manonmaniam Sundaranar University, Tirunelveli</b><span>CGPA</span><div class="cgpa">8.0 <small>/ 10.0</small></div></div>
+    </div>
+    <ul class="tl">
+      <li><div class="node">2018</div><div><b>Started B.Sc Computer Science</b><span>Aditanar College of Arts and Science</span></div></li>
+      <li><div class="node g">2021</div><div><b>Graduated — CGPA 8.0</b><span>Manonmaniam Sundaranar University</span></div></li>
+      <li><div class="node v">Dec’21</div><div><b>Joined Kal Cables</b><span>Jr. Software Developer · .NET Full-stack</span></div></li>
+      <li><div class="node">Dec’25</div><div><b>Joined Knet Solutions</b><span>Software Developer · ASP.NET Core</span></div></li>
+      <li><div class="node g">Now</div><div><b>Growing and contributing</b><span>AI, APIs, Automation</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="ct">
+    <span class="eyebrow mid">LET’S TALK</span>
+    <h2 class="mid">Get In <span class="grad">Touch</span></h2>
+    <p class="intro">Open to new opportunities in full-stack .NET development, API engineering and AI-assisted development. Let’s build something great.</p>
+    <div class="cg">
+      <div class="cc"><div class="ic">✉️</div><small>EMAIL</small><b>sudharsun2072021@gmail.com</b><button class="copy" id="copy" type="button">Copy</button><a class="act" href="https://mail.google.com/mail/?view=cm&to=sudharsun2072021@gmail.com">Draft in Gmail →</a><a class="alt" href="mailto:sudharsun2072021@gmail.com">or default mail app</a></div>
+      <div class="cc"><div class="ic">📞</div><small>PHONE</small><b>7402158591</b><span class="sp"></span><a class="act" href="tel:+917402158591">Call Now →</a></div>
+      <div class="cc"><div class="ic">💼</div><small>LINKEDIN</small><b>sudharsun-v-18315a337</b><span class="sp"></span><a class="act" href="https://linkedin.com/in/sudharsun-v-18315a337">Connect →</a></div>
+      <div class="cc"><div class="ic">🐙</div><small>GITHUB</small><b>SudharsunSudhi</b><span class="sp"></span><a class="act" href="https://github.com/SudharsunSudhi">View profile →</a></div>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Sudharsun</footer>
+</div>
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+  var r=document.documentElement;r.dataset.theme=r.dataset.theme==='light'?'dark':'light';
+});
+var cp=document.getElementById('copy');
+cp.addEventListener('click',function(){try{navigator.clipboard.writeText('sudharsun2072021@gmail.com').then(function(){cp.textContent='Copied'},function(){cp.textContent='Press Ctrl+C'})}catch(e){cp.textContent='Not available'}});
+var links=[].slice.call(document.querySelectorAll('#menu li:not(.keep) a'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+addEventListener('scroll',function(){
+  var y=scrollY+140,cur=-1;
+  secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
+  links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+},{passive:true});
+</script>
+</body>
+</html>
